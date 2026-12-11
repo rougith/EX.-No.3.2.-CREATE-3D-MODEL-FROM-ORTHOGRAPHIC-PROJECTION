@@ -20,8 +20,6 @@ To create a 3D model from given orthographic projection.
 7.	Use extrude option to convert 3D model from sketch
 8.	After finishing the model convert to drawing sheet per  ISO standard.
 
-![image](https://user-images.githubusercontent.com/113594316/198823415-9d0a9454-b197-44bf-b90f-179c75602500.png)
-
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
 
